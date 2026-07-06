@@ -1,0 +1,188 @@
+.hidden{
+	display:none;
+}
+.f10{
+	font-size:10px;
+}
+.f12{
+	font-size:12px;
+}
+.f14{
+	font-size:14px;
+}
+.f16{
+	font-size:16px;
+}
+.f18{
+	font-size:18px;
+}
+.f20{
+	font-size:20px;
+}
+.f20b{
+	font-size:20px;
+	font-weight:bold;
+}
+.red{
+	color:#FF0000;
+}
+.red_b{
+	color:#FF0000;
+	font-weight:bold;
+}
+.red2_b{
+	color:#CC0000;
+	font-weight:bold;
+}
+.crimson{
+	color:#CC3366;
+}
+.blue{
+	color:#0000FF;
+}
+.brown{
+	color:#663300;
+}
+.orange{
+	color:#FF6600;
+}
+.glay{
+	color:#333;
+}
+.green{
+	color:#006666;
+}
+.purple{
+	color:#660099;
+}
+.black{
+	color:#000;
+}
+.black_bold{
+	color:#000;
+	font-weight:bold;
+}
+.bold{
+	font-weight:bold;
+}
+.lh140{
+	line-height:140%;
+}
+.lh180{
+	line-height:180%;
+}
+.m_top5{
+	margin-top:5px;
+}
+.m_top8{
+	margin-top:8px;
+}
+.m_top10{
+	margin-top:10px;
+}
+.m_top15{
+	margin-top:15px;
+}
+.m_top20{
+	margin-top:20px;
+}
+.m_top40{
+	margin-top:40px;
+}
+.m_btm5{
+	margin-bottom:5px;
+}
+.m_btm10{
+	margin-bottom:10px;
+}
+.m_btm15{
+	margin-bottom:15px;
+}
+.m_btm20{
+	margin-bottom:20px;
+}
+.m_btm25{
+	margin-bottom:25px;
+}
+.m_btm30{
+	margin-bottom:30px;
+}
+.m_btm40{
+	margin-bottom:40px;
+}
+.m_btm50{
+	margin-bottom:50px;
+}
+.m_btm60{
+	margin-bottom:60px;
+}
+.m_btm70{
+	margin-bottom:70px;
+}
+.m_btm80{
+	margin-bottom:80px;
+}
+.m_btm90{
+	margin-bottom:90px;
+}
+.m_btm100{
+	margin-bottom:100px;
+}
+.m_right5{
+	margin-right:5px;
+}
+.m_right10{
+	margin-right:10px;
+}
+.m_right15{
+	margin-right:15px;
+}
+.m_right20{
+	margin-right:20px;
+}
+.m_right25{
+	margin-right:25px;
+}
+.m_left5{
+	margin-left:5px;
+}
+.m_left8{
+	margin-left:8px;
+}
+.m_left15{
+	margin-left:15px;
+}
+.m_left50{
+	margin-left:50px;
+}
+.m_dbl5{
+	margin-top:5px;
+	margin-bottom:5px;
+}
+.m_dbl10{
+	margin-top:10px;
+	margin-bottom:10px;
+}
+.m_dbl15{
+	margin-top:15px;
+	margin-bottom:15px;
+}
+.m_dbl20{
+	margin-top:20px;
+	margin-bottom:20px;
+}
+.text_l{
+	text-align:left;
+}
+.text_c{
+	text-align:center;
+}
+.text_r{
+	text-align:right;
+}
+.float_l{
+	float:left;
+}
+.float_r{
+	float:right;
+}

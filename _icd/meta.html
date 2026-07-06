@@ -1,0 +1,23 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!--[if lt IE 9]>
+<script src="/_js/html5.js"></script>
+<script src="/_js/css3-mediaqueries.js"></script>
+<![endif]-->
+<script src="/_js/jquery.js"></script>
+<script src="/_js/fixedtop.js"></script>
+<script>
+  $(function () {
+      var $body = $('body');
+      //開閉用ボタンをクリックでクラスの切替え
+      $('#js__btn').on('click', function () {
+          $body.toggleClass('open');
+      });
+      //メニュー名以外の部分をクリックで閉じる
+      $('#js__nav').on('click', function () {
+          $body.removeClass('open');
+      });
+  });
+</script>
+<meta name="viewport" content="width=1200">

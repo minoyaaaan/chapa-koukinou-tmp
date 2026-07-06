@@ -1,0 +1,1059 @@
+/* SPレイアウト
+------------------------------------------------ */
+@media only screen and (max-width: 679px) {
+
+body{
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Meiryo, Osaka", "MS P ゴシック", "MS P Gothic", "sans-Serif";
+	font-size: 16px;
+	color: #333333;
+	-webkit-text-size-adjust: none;
+    background: url(../image/common/contents_bg.jpg);
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+img{
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+/* スタイル
+------------------------------------------------ */
+/* ヘッダー */
+header{
+    padding-bottom: 10px;
+    background: url(../image/common/header_bg.png) no-repeat right #99CC00;
+    background-size: contain;
+    background-position: right -80px center;
+}
+header #inbox{
+    margin: 0 10px;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+header .left{
+    width: 106px;
+    padding-top: 10px;
+    float: left;
+}
+header .right{
+    width: calc(100% - 114px);
+    float: right;
+}
+header .right h1{
+    padding-top: 30px;
+    font-size: 12px;
+    color: #FFF;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+header #contact{
+    width: 250px;
+    background: #FFF;
+    font-size: 0;
+    left: 0;
+    bottom: 0;
+    position: fixed;
+
+    z-index: 90;
+}
+header #contact .tel{
+    width: 190px;
+    display: inline-block;
+}
+header #contact .tel a{
+    height: 50px;
+    padding-top: 7px;
+    color: #FFF;
+    text-decoration: none;
+    background: -moz-linear-gradient(top, #FF4646, #FF0606);
+    background: -webkit-linear-gradient(top, #FF4646, #FF0606);
+    background: linear-gradient(to bottom, #FF4646, #FF0606);
+    box-sizing: border-box;
+    display: block;
+}
+header #contact .tel .phone{
+    width: 150px;
+    margin: 0 auto;
+    padding-left: 40px;
+    position: relative;
+}
+header #contact .tel .phone::before{
+    content: "";
+    width: 22px;
+    height: 30px;
+    background: url(../image/common/header_tel.png) no-repeat;
+    background-size: contain;
+    top: 4px;
+    left: 12px;
+    position: absolute;
+}
+header #contact .tel .phone dt{
+    font-size: 12px;
+    line-height: .8em;
+}
+header #contact .tel .phone dd{
+    font-size: 22px;
+    font-weight: 500;
+}
+header #contact .mail{
+    width: 60px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+}
+header #contact .mail a{
+    height: 50px;
+    padding-top: 16px;
+    background: -moz-linear-gradient(top, #FFA929, #FF9900);
+    background: -webkit-linear-gradient(top, #FFA929, #FF9900);
+    background: linear-gradient(to bottom, #FFA929, #FF9900);
+    display: block;
+    box-sizing: border-box;
+}
+header #contact .tel a:hover,
+header #contact .mail a:hover{
+    opacity: .9;
+}
+
+/* フッター */
+#foot_pt{
+    height: 70px;
+    margin: 0 auto ;
+    background: url(../image/common/pt_illust.png) no-repeat center bottom #99CC00;
+}
+footer{
+    padding-top: 20px;
+	background: #36B449;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+#foot{
+    margin: 0 auto;
+}
+#foot .left{
+    margin-bottom: 20px;
+}
+#foot .left .logo{
+    width: 140px;
+    margin: 0 auto 10px;
+}
+#foot .left .text{
+    margin: 0 10px;
+}
+#foot .left .text h2{
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #CCFFCC;
+    text-align: center;
+}
+#foot .left .works li{
+    padding-left: 1.2em;
+    font-size: 14px;
+    position: relative;
+}
+#foot .left .works li:before{
+    content: "●";
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+#foot .right{
+    margin-bottom: 20px;
+}
+#foot .right .list{
+    text-align: left;
+    font-size: 0;
+    
+}
+#foot .right .list:first-child{
+    border-top: 1px solid #FFF;
+}
+#foot .right .list li{
+    width: 50%;
+    font-size: 14px;
+    border-left: 1px solid #FFF;
+    border-bottom: 1px solid #FFF;
+    display: inline-block;
+    box-sizing: border-box;
+}
+#foot .right .list li a{
+    padding: 8px;
+    color: #FFF;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.18);
+    display: block;
+}
+#foot .right .list li a:hover{
+    background: rgba(255, 255, 255, 0.3);
+}
+#foot .right .list .top,
+#foot .right .list .coating,
+#foot .right .list .cleaning,
+#foot .right .list .company{
+    border-left: none;
+}
+footer #copyright{
+	padding-bottom: 66px;
+    color: #FFF;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: .1em;
+    text-indent: .1em;
+}
+footer #copyright a{
+	text-decoration: none;
+	color: #FFF;
+}
+#fixedTop {
+    right: 10px;
+    bottom: 10px;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    display: none;
+    background: #094e13;
+    position: fixed;
+    z-index: 9999;
+    border-radius: 5px;
+    -webkit-transform: translateZ(0);
+}
+#fixedTop:hover {
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    transition: all 0.3s;
+    opacity: 0.7;
+}
+
+/* ナビゲーション
+------------------------------------------------*/
+#gnavi{
+    display: none;
+}
+
+/* モーダルメニュー */
+.menu-btn{
+    width: 55px;
+    height: 50px;
+    font-size: 12px;
+    line-height: 44px;
+    text-align: center;
+    background: #FFF;
+    border: 3px solid #36B449;
+    cursor: pointer;
+    top: 10px;
+    right: 10px;
+    position: fixed;
+    z-index: 400;
+    box-sizing: border-box;
+}
+.menu-btn span {
+    color: #157b24;
+}
+.menu-btn span:after {
+    content: attr(data-txt-menu);
+}
+
+.open .menu-btn span:after {
+    content: attr(data-txt-close);
+}
+.menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.8);
+    -webkit-transition: all .5s;
+    transition: all .5s;
+    visibility: hidden;
+    opacity: 0;
+	z-index: 300;
+}
+.menu .navi{
+    margin-bottom: 20px;
+    padding-top: 80px;
+}
+.menu .navi > li{
+    width: 300px;
+    margin: 0 auto 16px;
+    font-size: 20px;
+    line-height: 1.8em;
+}
+.menu .navi li a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+}
+.menu .navi li a:hover {
+    color: #999;
+}
+.menu .navi > li a::before{
+    padding-right: .2em;
+    content: ">";
+}
+#contact_sp{
+    width: 300px;
+    margin: 0 auto;
+    color: #FFF;
+}
+#contact_sp .info{
+    margin-bottom: 30px;
+}
+#contact_sp .info li{
+    line-height: 1em;
+    margin: 0 auto;
+    position: relative;
+}
+#contact_sp .info a{
+	padding: 10px;
+     color: #FFF;
+    text-decoration: none;
+    border: 1px solid #999;
+    display: block;
+}
+#contact_sp .info .tel{
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+#contact_sp .info .mail{
+    font-size: 20px;
+}
+#contact_sp .info span{
+    padding-left: 32px;
+}
+#contact_sp .info .tel span::before{
+    content: "";
+    width: 20px;
+    height: 26px;
+    top: 8px;
+    left: 12px;
+    background: url(../image/common/header_tel.png) no-repeat top center;
+    background-size: contain;
+    position: absolute;
+}
+#contact_sp .info .mail span::before{
+    content: "";
+    width: 24px;
+    height: 16px;
+    top: 12px;
+    left: 10px;
+    background: url(../image/common/header_mail.png) no-repeat top center;
+    background-size: contain;
+    position: absolute;
+}
+#contact_sp .time{
+    font-size: 18px;
+}
+#contact_sp .time a{
+    color: #FFF;
+}
+
+/* 開閉用ボタンがクリックされた時のスタイル */
+.open .menu {
+    cursor: url(../../images/cross.svg) ,auto;
+    -webkit-transition: all .5s;
+    transition: all .5s;
+    visibility: visible;
+    opacity: 1;
+}
+
+/* パンくずリスト
+------------------------------------------------ */
+#rootlist{
+    margin: 0 10px 30px;
+    font-size: 10px;
+}
+#rootlist span{
+	margin: 0 5px;
+}
+#rootlist a{
+    color: #333;
+}
+
+/* Hタグ
+------------------------------------------------ */
+#h2_wrap{
+    background: url(../image/common/h2_bg.jpg) no-repeat center;
+    background-size: cover;
+}
+h2.title{
+    margin: 0 auto 10px;
+    padding: 22px 0 24px;
+    font-size: 28px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-indent: .1em;
+    text-align: center;
+    text-shadow: 0px 0px 1px #FFF, 0px 0px 2px #FFF, 0px 0px 3px #FFF, 0px 0px 4px #FFF, 0px 0px 5px #FFF, 0px 0px 6px #FFF, 0px 0px 7px #FFF, 0px 0px 8px #FFF;
+}
+h2.title span{
+    font-size: 12px;
+    color: #660000;
+    font-weight: 400;
+    display: block;
+    text-shadow: none;
+}
+h3.title{
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: #660000;
+}
+h3.title span{
+    padding: 4px 50px;
+    border-bottom: 2px dotted #660000;
+    border-top: 2px dotted #660000;
+}
+h3.title2{
+	margin: 0 10px 30px;
+    padding: 8px 4px;
+    font-size: 22px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    color: #660000;
+    border-bottom: 2px dotted #660000;
+    border-top: 2px dotted #660000;
+}
+
+/* 共通
+------------------------------------------------ */
+#contents{
+    padding-bottom: 30px;
+}
+#contents .cbox{
+    margin: 0 10px 80px;
+}
+#contents .cbox_m60{
+    margin: 0 10px 40px;
+}
+#contents .cbox_m0{
+    margin: 0 10px;
+}
+#contents p{
+    margin-bottom: 20px;
+    line-height: 1.6em;
+}
+#contents p:last-child{
+    margin-bottom: 0;
+}
+br.pc{
+	display: none;
+}
+.block_sp{
+    display: inline-block;
+}
+a.pt_link{
+    padding-left: 1.2em;
+    font-size: 14px;
+    position: relative;
+}
+a.pt_link::before{
+    content: ">";
+    color: #c00;
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+
+/*---会社案内等　リスト表示---*/
+.item_list .item{
+    padding: 10px;
+    border-bottom: 1px solid #9B8F3C;
+}
+.item_list{
+    border-top: 1px solid #9B8F3C;
+}
+.item_list .item > dt{
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    vertical-align: top;
+}
+.item_list .item > dt span{
+    padding: 4px 10px;
+    border-left: 3px solid #FF7F00;
+    display: block;
+}
+.item_list .item > dd{
+    padding: 5px 0;
+    display: block;
+    box-sizing: border-box;
+}
+
+/*---テーブル---*/
+table.stdt1{
+	width: 100%;
+	margin: 0 auto;
+	margin-bottom: 10px;
+	border-collapse: collapse;
+	border-top: solid 1px #bfbfbf;
+    background: #FFF;
+}
+table.stdt1 caption{
+	text-align: left;
+}
+table.stdt1 th,
+table.stdt1 td{
+	border: solid 1px #bfbfbf;
+    border-top: none;
+	padding: 10px;
+	text-align: left;
+    display: block;
+}
+table.stdt1 th{
+	background: #ebebeb;
+	white-space: nowrap;
+	color: #333333;
+}
+
+/*---お知らせ---*/
+#news .log{
+    padding: 0 4px;
+}
+#news .log dl{
+    margin-bottom: 10px;
+}
+#news .log dt{
+    font-size: 14px;
+    font-weight: bold;
+    color: #990000;
+}
+
+#p_news #news .log{
+    padding: 10px 0 0;
+    border-top: 1px solid #9b8f3c;
+}
+#p_news #news .log dl{
+    margin: 0 0 10px 0;
+    padding: 0 10px 10px;
+    border-bottom: 1px solid #9b8f3c;
+}
+
+/*---地図---*/
+.ggmap{
+    position: relative;
+    padding-bottom: 56.25%;
+    padding-top: 30px;
+    height: 0;
+    overflow: hidden;
+    clear: both;
+}
+.ggmap iframe,
+.ggmap object,
+.ggmap embed{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* トップページ
+------------------------------------------------ */
+/*---コピー---*/
+#p_top #copy .bg_wrap{
+    padding: 20px 0 20px;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+#p_top #copy .left{
+    width: 170px;
+    height: 126px;
+    margin: 0 auto 10px;
+    background: #FFF;
+    border: 3px solid #36B449;
+    box-sizing: border-box;
+    position: relative;
+}
+#p_top #copy h2{
+    width: 140px;
+    font-size: 18px;
+    color: #36B449;
+    letter-spacing: -0.08em;
+    line-height: 1.2em;
+    text-align: center;
+    font-weight: 900;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+#p_top #copy .right{
+    padding: 0 10px;
+    background: url(../image/common/pt_illust.png) no-repeat bottom center;
+	
+}
+#p_top #copy .right h3{
+    margin-bottom: 20px;
+    color: #36B449;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: .02em;
+    text-shadow: 0px 0px 1px #FFF, 0px 0px 2px #FFF, 0px 0px 3px #FFF, 0px 0px 4px #FFF, 0px 0px 5px #FFF, 0px 0px 6px #FFF, 0px 0px 7px #FFF, 0px 0px 8px #FFF;
+    text-align: center;
+}
+#p_top #copy .text{
+    padding-bottom: 56px;
+    font-size: 16px;
+    line-height: 1.5em;
+    text-shadow: 0px 0px 1px #FFF, 0px 0px 2px #FFF, 0px 0px 3px #FFF, 0px 0px 4px #FFF, 0px 0px 5px #FFF, 0px 0px 6px #FFF, 0px 0px 7px #FFF, 0px 0px 8px #FFF;
+}
+
+/*---リフォーム実績---*/
+#p_top #reform .bg_wrap{
+    padding: 30px 0 14px;
+    background: #99CC00;
+}
+#p_top #reform h2{
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFF;
+    text-align: center;
+    letter-spacing: .1em;
+    text-indent: .1em;
+}
+#p_top #reform h2 span{
+    padding: 4px 10px;
+    border-top: 2px dotted #FFF;
+    border-bottom: 2px dotted #FFF;
+}
+#p_top #reform .box{
+    margin: 0 10px 30px;
+    padding: 10px 4px 16px;
+    background: #FFF;
+        box-sizing: border-box;
+}
+#works-list{
+    text-align: center;
+    font-size: 0;
+}
+#works-list dl{
+    width: 46%;
+    margin: 0 2% 20px;
+    display: inline-block;
+}
+#works-list dl dd{
+    margin-bottom: 10px;
+}
+#works-list dl dd:hover{
+	opacity: 0.6;
+	transition-duration: 0.3s;
+}
+#works-list dl dt:hover{
+	text-decoration: underline;
+}
+#works-list dl dt{
+    font-size: 14px;
+}
+#p_top #reform .box .button{
+    width: 80%;
+    margin: 0 auto;
+}
+#p_top #reform .box .button li{
+    font-size: 16px;
+    text-align: center;
+}
+#p_top #reform .box .button li a{
+    padding: 10px 0;
+    color: #333;
+    text-decoration: none;
+    display: block;
+    border: 1px solid #FF6600;
+}
+#p_top #reform .box .button li a span{
+    position: relative;
+}
+#p_top #reform .box .button li a span::after{
+    content: "";
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 8px solid #CC0000;
+    top: 5px;
+    right: -26px;
+    position: absolute;
+}
+#p_top #reform .box .button li a:hover{
+    background: #ffeadc;
+}
+#p_top #reform .bunner{
+    margin: 0 10px;
+    font-size: 0;
+}
+#p_top #reform .bunner li{
+    width: 46%;
+    margin: 0 2% 14px;
+    display: inline-block;
+}
+#p_top #reform .bunner li img{
+    width: 100%;
+}
+
+/*---お知らせ・ブログ---*/
+#p_top #news .bg_wrap{
+    padding: 0 10px 20px;
+    background: #99CC00;
+}
+#p_top #news .box{
+    padding: 10px;
+    background: #EBF5CC;
+}
+#p_top #news .news{
+    margin-bottom: 10px;
+}
+#p_top #news .title_wrap{
+    margin-bottom: 10px;
+    padding: 0 4px 8px;
+    border-bottom: 3px solid  #36B44B;
+}
+#p_top #news h2{
+    width: calc(100% - 86px);
+    font-size: 18px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 500;
+    display: inline-block;
+}
+#p_top #news .title_wrap .backno{
+    width: 80px;
+    text-align: right;
+    display: inline-block;
+}
+
+/*---店舗紹介---*/
+#p_top #office{
+    padding: 20px 0 10px;
+    background: #99CC00;
+}
+#p_top #office .wrap{
+    margin: 0 10px;
+    font-size: 0;
+    background: #99CC00;
+}
+#p_top #office .box{
+    margin: 0 0 1px;
+    padding: 12px 10px 15px;
+    background: #CCE680;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+#p_top #office .box h3{
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    text-align: center;
+}
+#p_top #office .box .item{
+    margin-bottom: 10px;
+}
+#p_top #office .box .item dt{
+    margin-bottom: 10px;
+    text-align: center;
+}
+#p_top #office .box .item .address{
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+#p_top #office .box .item .tel{
+    font-size: 20px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+}
+#p_top #office .box .item .tel a{
+    padding-left: 34px;
+    color: #990000;
+    text-decoration: none;
+    position: relative;
+}
+#p_top #office .box .item .tel a::before{
+    content: "";
+    width: 26px;
+    height: 22px;
+    top: 2px;
+    left: 0px;
+    background: url(../image/common/tel_icon.png) no-repeat;
+    background-size: contain;
+    position: absolute;
+}
+#p_top #office .box .detail{
+    text-align: right;
+}
+
+/* リフォーム
+------------------------------------------------ */
+#p_reform #concept{
+	margin-bottom: 40px;
+	padding: 30px 10px;
+	background: url(../reform/image/concept_bg_sp.jpg) no-repeat;
+	background-size: cover;
+	font-size: 18px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: bold;
+	line-height: 180%;
+    text-shadow: 0px 0px 1px #FFF, 0px 0px 2px #FFF, 0px 0px 3px #FFF, 0px 0px 4px #FFF, 0px 0px 5px #FFF, 0px 0px 6px #FFF, 0px 0px 7px #FFF, 0px 0px 8px #FFF;
+}
+
+/* 会社案内
+------------------------------------------------ */
+
+/*---店舗案内---*/
+#p_company #office .bg{
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.6);
+    box-sizing: border-box;
+}
+#p_company #office .box{
+    margin-bottom: 10px;
+}
+#p_company #office #mishima .box{
+    margin-bottom: 0;
+}
+#p_company #office .left{
+    margin-bottom: 20px
+}
+#p_company #office .item dt{
+    margin-bottom: 10px;
+    padding: 6px 14px;
+    font-size: 22px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    line-height: 1em;
+    border-left: 3px solid #FF7F00;
+}
+#p_company #office .item .address{
+    margin-bottom: 10px;
+}
+#p_company #office .item .tel{
+    margin-bottom: 6px;
+}
+#p_company #office .item .tel a{
+    padding-left: 32px;
+    font-size: 22px;
+    color: #990000;
+    text-decoration: none;
+    position: relative;
+}
+#p_company #office .item .tel a::before{
+    content: "";
+    width: 26px;
+    height: 22px;
+    top: 3px;
+    left: 0;
+    background: url(../image/common/tel_icon.png) no-repeat;
+    background-size: contain;
+    position: absolute;
+}
+#p_company #office #mishima dt span{
+    font-size: 18px;
+}
+
+/* 施工事例
+------------------------------------------------ */
+#p_works #category{
+    padding: 10px 10px 0;
+	font-size: 0;
+	text-align: center;
+    background: #FFF;
+}
+#p_works #category dl{
+    width: 31.2%;
+    margin: 0 1% 14px;
+    display: inline-block;
+    vertical-align: top;
+}
+#p_works #category dl dd{
+    margin-bottom: 5px;
+}
+#p_works #category dl dd:hover{
+	opacity: 0.6;
+	transition-duration: 0.3s;
+}
+#p_works #category dl dt:hover{
+	text-decoration: underline;
+}
+#p_works #category dl dt{
+    font-size: 14px;
+}
+#p_works #list{
+	font-size: 0;
+}
+#p_works #list dl{
+	width: 48%;
+    margin: 0 1% 20px;
+	display: inline-block;
+	vertical-align: top;
+}
+#p_works #list dl dt{
+	margin-bottom: 10px;
+	padding: 6px;
+	background: #FFF;
+	border: 1px #999 solid;
+    box-shadow: 0px 0px 1px #D1C98F, 0px 0px 2px #D1C98F, 0px 0px 3px #D1C98F, 0px 0px 4px #D1C98F, 0px 0px 5px #D1C98F, 0px 0px 6px #D1C98F, 0px 0px 7px #FFF, 0px 0px 8px #D1C98F;
+    position: relative;
+}
+#p_works #list dl dt img{
+    width: 100%;
+    height: 130px;
+	object-fit: cover;
+}
+#p_works #list dl dt:hover img{
+	opacity: 0.6;
+	transition-duration: 0.3s;
+}
+#p_works #list dl dd{
+	font-size: 14px;
+}
+#p_works #details .ba{
+	margin-bottom: 40px;
+    text-align: center;
+	font-size: 0;
+}
+#p_works #details .ba dl.before{
+	margin-bottom: 50px;
+	color: #03C;
+    position: relative;
+}
+#p_works #details .ba dl.before::after{
+    content: "＞";
+	position: absolute;
+	bottom: -44px;
+    left: calc( 50% - 10px);
+	font-size: 26px;
+	color: #C00; transform:rotate(90deg);
+}
+#p_works #details .ba dl.after{
+	color: #C00;
+}
+#p_works #details .ba dt{
+	margin-bottom: 10px;
+	text-align: center;
+	font-size: 22px;
+}
+#p_works #details .ba dd.img{
+	margin-bottom: 10px;
+}
+#p_works #details .ba dd.img img{
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+    box-shadow: 0px 0px 1px #D1C98F, 0px 0px 2px #D1C98F, 0px 0px 3px #D1C98F, 0px 0px 4px #D1C98F, 0px 0px 5px #D1C98F, 0px 0px 6px #D1C98F, 0px 0px 7px #FFF, 0px 0px 8px #D1C98F;
+}
+#p_works #details .ba dd{
+	font-size: 16px;
+	color: #333;
+}
+#p_works #details .free{
+	margin-bottom: 40px;
+}
+#p_works #details #option{
+	font-size: 0;
+}
+#p_works #details #option dl{
+	width: 48%;
+	margin: 0 1% 30px;
+	display: inline-block;
+	vertical-align: top;
+	font-size: 14px;
+}
+#p_works #details #option dt{
+	margin-bottom: 10px;
+}
+#p_works #details #option dt img{
+	width: 100%;
+    height: 130px;
+	object-fit: cover;
+    box-shadow: 0px 0px 1px #D1C98F, 0px 0px 2px #D1C98F, 0px 0px 3px #D1C98F, 0px 0px 4px #D1C98F, 0px 0px 5px #D1C98F, 0px 0px 6px #D1C98F, 0px 0px 7px #FFF, 0px 0px 8px #D1C98F;
+}
+
+/* お問合わせ
+------------------------------------------------ */
+
+/*お電話*/
+#p_contact #tel .text{
+    margin-bottom: 20px
+}
+#p_contact #tel .office .item{
+    margin: 0 5px 20px;
+    padding: 6px 10px;
+    border-left: 3px solid #FF7F00;
+}
+#p_contact #tel .office .item dt{
+    font-size: 18px;
+}
+#p_contact #tel .office .item dd{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+#p_contact #tel .office .item dd a{
+    font-size: 20px;
+    color: #990000;
+    text-decoration: none;
+    position: relative;
+}
+#p_contact #tel .office .item dd a::before{
+    content: "";
+    width: 24px;
+    height: 22px;
+    top: 4px;
+    left: -30px;
+    background: url(../image/common/tel_icon.png) no-repeat;
+    background-size: contain;
+    position: absolute;
+}
+#p_contact #tel .right{
+    width: 74%;
+    max-width: 432px;
+    margin: 0 auto 20px;
+}
+
+/*メールフォーム*/
+#p_contact #form .item_list dt b{
+    color: #c00;
+    font-size: 16px;
+}
+#p_contact #form .item_list .end{
+    margin-bottom: 50px;
+}
+#p_contact #form .button input{
+    width: 200px;
+    margin: 0 auto;
+    padding: 10px 0;
+    color: #FF6600;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #FF6600;
+    background: #FFF;
+    display: block;
+    cursor: pointer;
+}
+#p_contact #form .button input:hover{
+    background: #ffeadc;
+}
+form .wl{
+	width: 96%;
+}
+form .ws{
+	width: 90%;
+}
+form .wss{
+	width: 70%;
+}
+form .wsss{
+	width: 50%;
+}
+
+}

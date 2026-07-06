@@ -1,0 +1,87 @@
+/* FORMの余計な空白削除 */
+form{
+	margin:0;
+	padding:0;
+}
+
+/* リストの余計な空白削除 */
+ul, ol, li{
+	margin:0;
+	padding:0;
+}
+ul, li {
+	list-style-type:none;
+}
+
+/* h1～h6 の余計な空白削除 */
+h1, h2, h3, h4, h5, h6{
+	margin:0;
+	padding:0;
+	font-weight:normal;
+}
+
+/* 定義リストの余計な空白削除 */
+dl, dt, dd{
+	margin:0;
+	padding:0;
+}
+
+/* P の余計な空白削除 */
+p{
+	margin:0;
+	padding:0;
+}
+
+/* IMG のボーダーを非表示、画像と画像の隙間を0 */
+img{
+	border:none;
+	margin:0;
+	padding:0;
+	vertical-align:top; 
+}
+
+/* TABLE のボーダーを非表示 */
+table{
+	border:none;
+}
+
+/* IEで起こるBRのバグ回避 */
+br{
+	letter-spacing:normal;
+	font-size:0px;
+}
+
+/* フォントスタイル ノーマル化 */
+address , em{
+	font-style:normal;
+}
+
+/* フロートクリア */
+.clear{
+	clear:both;
+	line-height:0;
+	height:0;
+	font-size:0;
+}
+.clearfix:after {
+    content:" ";
+    display:block;
+    clear:both;
+}
+
+/* WP画像回り込み */
+img.alignright{
+	margin:0 0 2px 7px;
+}
+
+img.alignleft{
+	margin:0 7px 2px 0;
+}
+
+.alignright{
+	float:right;
+}
+
+.alignleft{
+	float:left;
+}

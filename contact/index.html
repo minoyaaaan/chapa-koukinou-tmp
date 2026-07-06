@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>お問い合わせ | 株式会社モノテック</title>
+<meta name="Description" content="お問い合わせはこちらのメールフォームより受け付けております。"/>
+<link rel="stylesheet" href="/_css/import.css">
+<link rel="stylesheet" href="/_css/print.css" media="print">
+<?php include("../_icd/meta.html"); ?>
+</head>
+
+<body id="p_contact">
+<?php include("../_icd/head.html"); ?>
+<h2 class="title"><span>お問い合わせ</span></h2>
+<div id="rootlist">
+<p><a href="/">トップページ</a><span>&gt;</span>お問い合わせ</p>
+</div>
+<div id="contents">
+<section id="mail">
+<h3 class="title">メールフォーム</h3>
+<div class="box cbox">
+<form action="mail.php" method="post" enctype="multipart/form-data">
+<dl>
+<dt>お名前<span>必須</span></dt>
+<dd><input type="text" name="お名前" value="" class="wm"></dd>
+</dl>
+<dl>
+<dt>ふりがな<span>必須</span></dt>
+<dd><input type="text" name="ふりがな" value="" class="wm"></dd>
+</dl>
+<dl>
+<dt>メールアドレス<span>必須</span></dt>
+<dd><input type="text" name="メールアドレス" value="" class="wl"></dd>
+</dl>
+<dl>
+<dt>電話番号<span>必須</span></dt>
+<dd><input type="text" name="電話番号" value="" class="wm"></dd>
+</dl>
+<dl class="textarea">
+<dt>お問い合わせ内容<span>必須</span></dt>
+<dd><textarea name="お問い合わせ内容" rows="8" class="wl"></textarea></dd>
+</dl>
+<div class="button"><input type="submit" value="送信内容を確認する"></div>
+</form>
+</div>
+</section>
+</div>
+<?php include("../_icd/foot.html"); ?>
+</body>
+</html>

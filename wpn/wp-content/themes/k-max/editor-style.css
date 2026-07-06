@@ -1,0 +1,85 @@
+/* フォントを指定するクラス */
+.editor-styles-wrapper .wp-block{
+	max-width: 940px;
+}
+body{
+	font-family: "Noto Sans JP", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Meiryo, Osaka", "MS P ゴシック", "MS P Gothic", "sans-Serif";
+	font-size: 16px;
+	color: #333333;
+	-webkit-text-size-adjust: none;
+}
+body p{
+	margin-bottom: 20px;
+}
+.editor-area img{
+	max-width: 100%;
+	height: auto;
+	padding: 5px;
+}
+
+/* hタグ */
+h3{
+	width: calc(100% + 20px);
+	margin: 50px 0;
+	margin-left: -10px;
+	margin-right: -10px;
+	background: #147B00;
+	padding: 18px 10px;
+	font-size: 20px;
+	font-weight: bold;
+	color: #ffffff;
+}
+h3:first-child{
+	margin-top: 0;
+}
+h4{
+	width: auto;
+	margin-bottom: 20px;
+	padding: 10px 5px;
+	border-bottom: 1px #147B00 solid;
+	font-size: 18px;
+	font-weight: bold;
+}
+h4:before{
+    content: "●";
+    color: #0D7A75;
+	margin-right: 5px;
+}
+h5{
+	width: auto;
+	margin-bottom: 20px;
+	padding: 3px 5px;
+	background: #FFF8DF;
+	font-size: 16px;
+	font-weight: bold;
+	color: #F99600;
+}
+h6{
+	width: auto;
+	margin-bottom: 20px;
+	font-size: 16px;
+	font-weight: bold;
+	color: #147B00;
+}
+h6:before{
+    content: "✅";
+}
+/* テーブル */
+table{
+	width: 100%;
+	margin: 0 auto;
+	margin-bottom: 10px;
+	border-collapse: collapse;
+	border: solid 1px #e0e0e0;
+}
+table th,
+table td{
+	border: solid 1px #e0e0e0;
+	padding: 10px;
+	text-align: left;
+}
+table th{
+	background: #F5F5F5;
+	white-space: nowrap;
+	color: #333333;
+}
