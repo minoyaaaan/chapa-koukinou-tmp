@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="/_css/pc.css">
 <link rel="stylesheet" href="/_css/print.css" media="print">
 <link rel="stylesheet" href="/_js/vegas/vegas.min.css">
-<link rel="stylesheet" href="/_js/swiper/swiper-bundle.min.css">
+<link rel="stylesheet" href="/_js/slick/slick.css">
+<link rel="stylesheet" href="/_js/slick/slick-theme.css">
 <?php include("_icd/meta.html"); ?>
 </head>
 
@@ -120,7 +121,40 @@ slides: [
 	overlay: '/_js/vegas/overlays/02.png'
 });
 </script>
-<script src="/_js/swiper/swiper-bundle.min.js"></script>
-<script src="/_js/swiper/my_swiper.js"></script>
+<script src="/_js/slick/slick.min.js"></script>
+<script>
+$(function () {
+$('.slider').slick({
+slidesToShow: 4,
+slidesToScroll: 1,
+centerMode: true,
+centerPadding: '12%',
+infinite: true,
+autoplay: true,
+autoplaySpeed: 4000,
+speed: 600,
+dots: true,
+arrows: false,
+pauseOnHover: false,
+pauseOnFocus: false,
+responsive: [
+{
+breakpoint: 1024,
+settings: {
+slidesToShow: 3,
+centerPadding: '8%'
+}
+},
+{
+breakpoint: 680,
+settings: {
+slidesToShow: 1,
+centerPadding: '15%'
+}
+}
+]
+});
+});
+</script>
 </body>
 </html>
