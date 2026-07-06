@@ -266,11 +266,10 @@ header nav ul.emp_nav .estimate a i {
 /* パンくずリスト
 ------------------------------------------------ */
 #rootlist {
-	max-width: 1180px;
-	min-width: 900px;
-	width: 86%;
-	margin: 0 auto 60px;
-	padding: 0 20px;
+	width: 96%;
+	max-width: 1640px;
+	margin: 0 auto;
+	margin-bottom: 60px;
 	font-size: 12px;
 }
 #rootlist span {
@@ -290,10 +289,39 @@ header nav ul.emp_nav .estimate a i {
 /* Hタグ
 ------------------------------------------------ */
 h2.title {
-
+	margin-bottom: 10px;
+	padding: 100px 0;
+	background: url(/image/common/bg_h2.webp) center no-repeat;
+	background-size: cover;
+}
+h2.title span {
+	width: 96%;
+	max-width: 1640px;
+	margin: 0 auto;
+	font-size: 40px;
+	font-weight: bold;
+	color: #fff;
+	display: block;
 }
 h3.title {
-
+	margin-bottom: 40px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+h3.title span {
+	font-size: 32px;
+	font-weight: bold;
+	color: #095477;
+}
+h3.title:before,
+h3.title:after {
+	content: "";
+	width: 50px;
+	height: 5px;
+	background: #006B9D;
+	display: block;
 }
 /* 共通
 ------------------------------------------------ */
@@ -727,5 +755,136 @@ br.sp {
 	font-weight: bold;
 	color: #006B9D;
 	text-align: center;
+}
+/* お問い合わせ
+------------------------------------------------ */
+#mail .box {
+	padding: 60px 70px;
+	background: #fff;
+	box-shadow: 0 0 6px rgba(0, 0, 0, .16);
+}
+#mail dl {
+	padding: 15px ;
+	border-bottom: 1px #ACACAC solid;
+	display: flex;
+	gap: 30px;
+}
+#mail dl:last-of-type {
+	margin-bottom: 60px;
+}
+#mail dt {
+	width: 260px;
+	height: 50px;
+	padding-left: 20px;
+	font-weight: bold;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: relative;
+}
+#mail dt span {
+	padding: 0 5px;
+	border: 1px #CC4242 solid;
+	font-size: 14px;
+	color: #CC4242;
+}
+#mail dt:before {
+	content: "";
+	width: 10px;
+	height: 10px;
+	background: #006B9D;
+	display: block;
+	position: absolute;
+	top: 18px;
+	left: 0 ;
+}
+#mail dd {
+	flex: 1;
+}
+#mail dd > input {
+	height: 50px;
+	padding: 10px;
+	background: #F5F5F5;
+	border: none;
+}
+#mail dd p {
+	margin-bottom: 0;
+}
+#mail dl.address select,
+#mail dl.address input {
+	margin-bottom: 15px;
+}
+#mail dl.address select {
+	height: 50px;
+	padding: 0 10px;
+	border: 1px #9E9E9E solid;
+}
+#mail dl.label dd,
+#mail dl.radio dd {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+#mail textarea {
+	height: 300px;
+	padding: 10px;
+	background: #F5F5F5;
+	border: none;
+}
+#mail dl.file dd > input,
+#mail dl.calendar dd > input {
+	height: auto;
+	padding: 10px 0;
+	background: transparent;
+}
+#mail dl.calendar dd {
+	padding: 10px 0;
+	padding-bottom: 0;
+}
+#mail dl.calendar dd > input {
+	margin-bottom: 10px;
+	border: 1px #9E9E9E solid;
+}
+input[type="submit"] {
+    width: 260px;
+	height: 60px;
+	margin: 0 auto;
+	margin-bottom: 20px;
+	background: #FBB800;
+	background-size: 12px;
+	border: none;
+	font-size: 16px;
+	font-weight: bold;
+	color: #fff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+input[type="submit"]:hover {
+	opacity: .7;
+	cursor: pointer
+}
+ul.policy {
+	text-align: center;
+}
+ul.policy a {
+	color: #505050;
+	display: inline-block;
+	text-decoration: underline;
+}
+/* フォーム幅
+------------------------------------------------ */
+form .wl {
+	width: 100% !important;
+}
+form .wm {
+	width: 50% !important;
+}
+form .ws {
+	width: 25% !important;
+}
+form .wss {
+	width: 10% !important;
 }
 }

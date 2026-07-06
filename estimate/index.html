@@ -1,0 +1,230 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>お見積り依頼 | 株式会社モノテック</title>
+<meta name="Description" content="お見積り依頼はこちらのメールフォームより受け付けております。"/>
+<link rel="stylesheet" href="/_css/import.css">
+<link rel="stylesheet" href="/_css/print.css" media="print">
+<?php include("../_icd/meta.html"); ?>
+</head>
+
+<body id="p_contact">
+<?php include("../_icd/head.html"); ?>
+<h2 class="title"><span>お見積り依頼</span></h2>
+<div id="rootlist">
+<p><a href="/">トップページ</a><span>&gt;</span>お見積り依頼</p>
+</div>
+<div id="contents">
+<section id="mail">
+<h3 class="title"><span>お見積り依頼フォーム</span></h3>
+<div class="box cbox">
+<form action="mail.php" method="post" enctype="multipart/form-data">
+<dl>
+<dt>貴社名</dt>
+<dd><input type="text" name="貴社名" class="wm"></dd>
+</dl>
+<dl>
+<dt>部署名</dt>
+<dd><input type="text" name="部署名" class="wm"></dd>
+</dl>
+<dl>
+<dt>お名前<span>必須</span></dt>
+<dd><input type="text" name="お名前" class="wm" required></dd>
+</dl>
+<dl>
+<dt>フリガナ<span>必須</span></dt>
+<dd><input type="text" name="フリガナ" class="wm" required></dd>
+</dl>
+<dl>
+<dt>メールアドレス<span>必須</span></dt>
+<dd><input type="email" name="メールアドレス" class="wl" required></dd>
+</dl>
+<dl>
+<dt>電話番号<span>必須</span></dt>
+<dd><input type="tel" name="電話番号" class="wm" required></dd>
+</dl>
+<dl class="address">
+<dt>ご住所</dt>
+<dd>
+<p>都道府県</p>
+<select name="都道府県">
+<option value="">選択してください</option>
+<option>北海道</option>
+<option>青森県</option>
+<option>岩手県</option>
+<option>宮城県</option>
+<option>秋田県</option>
+<option>山形県</option>
+<option>福島県</option>
+<option>茨城県</option>
+<option>栃木県</option>
+<option>群馬県</option>
+<option>埼玉県</option>
+<option>千葉県</option>
+<option>東京都</option>
+<option>神奈川県</option>
+<option>新潟県</option>
+<option>富山県</option>
+<option>石川県</option>
+<option>福井県</option>
+<option>山梨県</option>
+<option>長野県</option>
+<option>岐阜県</option>
+<option>静岡県</option>
+<option>愛知県</option>
+<option>三重県</option>
+<option>滋賀県</option>
+<option>京都府</option>
+<option>大阪府</option>
+<option>兵庫県</option>
+<option>奈良県</option>
+<option>和歌山県</option>
+<option>鳥取県</option>
+<option>島根県</option>
+<option>岡山県</option>
+<option>広島県</option>
+<option>山口県</option>
+<option>徳島県</option>
+<option>香川県</option>
+<option>愛媛県</option>
+<option>高知県</option>
+<option>福岡県</option>
+<option>佐賀県</option>
+<option>長崎県</option>
+<option>熊本県</option>
+<option>大分県</option>
+<option>宮崎県</option>
+<option>鹿児島県</option>
+<option>沖縄県</option>
+</select>
+<p>市区町村・番地</p>
+<input type="text" name="市区町村・番地" class="wl">
+<p>建物名</p>
+<input type="text" name="建物名" class="wl">
+</dd>
+</dl>
+<dl class="label">
+<dt>ご希望の連絡方法</dt>
+<dd>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="メール">
+メール
+</label>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="お電話">
+お電話
+</label>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="その他">
+その他
+</label>
+</dd>
+</dl>
+<dl class="radio">
+<dt>お見積り内容<span>必須</span></dt>
+<dd>
+<label>
+<input type="radio" name="お問い合わせ種別" value="新規製作の見積り" required>
+新規製作の見積り
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="継続案件の単価確認">
+継続案件の単価確認
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="試作検討">
+試作検討
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="その他">
+その他
+</label>
+</dd>
+</dl>
+<dl class="radio">
+<dt>ご相談の形式（現在の状況）</dt>
+<dd>
+<label>
+<input type="radio" name="ご相談の形式（現在の状況）" value="図面がある（データまたは紙図面を添付して依頼）">
+図面がある（データまたは紙図面を添付して依頼）
+</label>
+<label>
+<input type="radio" name="ご相談の形式（現在の状況）" value="現物がある（弊社へ持参、または郵送して依頼）">
+現物がある（弊社へ持参、または郵送して依頼）
+</label>
+<label>
+<input type="radio" name="ご相談の形式（現在の状況）" value="写真・スケッチがある（現状の写真から概算依頼）">
+写真・スケッチがある（現状の写真から概算依頼）
+</label>
+<label>
+<input type="radio" name="ご相談の形式（現在の状況）" value="現地確認・出張測定を希望（大型設備や取り外し不可なもの）">
+現地確認・出張測定を希望（大型設備や取り外し不可なもの）
+</label>
+</dd>
+</dl>
+<dl class="radio">
+<dt>材質（素材）</dt>
+<dd>
+<label>
+<input type="radio" name="材質（素材）" value="SUS304" required>
+SUS304
+</label>
+<label>
+<input type="radio" name="材質（素材）" value="アルミ（A5052）">
+アルミ（A5052）
+</label>
+<label>
+<input type="radio" name="材質（素材）" value="S45C">
+S45C
+</label>
+<label>
+<input type="radio" name="材質（素材）" value="その他">
+その他
+</label>
+</dd>
+</dl>
+<dl>
+<dt>数量</dt>
+<dd><input type="tel" name="数量" class="wm" required></dd>
+</dl>
+<dl class="textarea">
+<dt>ご依頼内容詳細<span>必須</span></dt>
+<dd>
+<textarea name="お問い合わせ内容" rows="8" class="wl"></textarea>
+</dd>
+</dl>
+<dl class="file">
+<dt>ファイル添付</dt>
+<dd>
+<input type="file" name="upfile[]"><br>
+<input type="file" name="upfile[]">
+</dd>
+</dl>
+<dl>
+<dt>ご希望の納期<span>必須</span></dt>
+<dd><input type="tel" name="数量" class="wm" required></dd>
+</dl>
+<dl class="calendar">
+<dt>技術打ち合わせ・WEB商談希望日</dt>
+<dd>
+<p>第一希望</p>
+<input type="date" name="第一希望日">
+<p>第二希望</p>
+<input type="date" name="第二希望日">
+</dd>
+</dl>
+<div class="button">
+<input type="submit" value="入力内容の確認">
+</div>
+<ul class="policy">
+<li><a href="/policy/">個人情報保護方針</a></li>
+</ul>
+</form>
+</div>
+</section>
+</div>
+<?php include("../_icd/foot.html"); ?>
+</body>
+</html>

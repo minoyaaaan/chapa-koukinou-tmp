@@ -18,30 +18,159 @@
 </div>
 <div id="contents">
 <section id="mail">
-<h3 class="title">メールフォーム</h3>
+<h3 class="title"><span>お問い合わせフォーム</span></h3>
 <div class="box cbox">
 <form action="mail.php" method="post" enctype="multipart/form-data">
 <dl>
-<dt>お名前<span>必須</span></dt>
-<dd><input type="text" name="お名前" value="" class="wm"></dd>
+<dt>貴社名</dt>
+<dd><input type="text" name="貴社名" class="wm"></dd>
 </dl>
 <dl>
-<dt>ふりがな<span>必須</span></dt>
-<dd><input type="text" name="ふりがな" value="" class="wm"></dd>
+<dt>部署名</dt>
+<dd><input type="text" name="部署名" class="wm"></dd>
+</dl>
+<dl>
+<dt>お名前<span>必須</span></dt>
+<dd><input type="text" name="お名前" class="wm" required></dd>
+</dl>
+<dl>
+<dt>フリガナ<span>必須</span></dt>
+<dd><input type="text" name="フリガナ" class="wm" required></dd>
 </dl>
 <dl>
 <dt>メールアドレス<span>必須</span></dt>
-<dd><input type="text" name="メールアドレス" value="" class="wl"></dd>
+<dd><input type="email" name="メールアドレス" class="wl" required></dd>
 </dl>
 <dl>
 <dt>電話番号<span>必須</span></dt>
-<dd><input type="text" name="電話番号" value="" class="wm"></dd>
+<dd><input type="tel" name="電話番号" class="wm" required></dd>
+</dl>
+<dl class="address">
+<dt>ご住所</dt>
+<dd>
+<p>都道府県</p>
+<select name="都道府県">
+<option value="">選択してください</option>
+<option>北海道</option>
+<option>青森県</option>
+<option>岩手県</option>
+<option>宮城県</option>
+<option>秋田県</option>
+<option>山形県</option>
+<option>福島県</option>
+<option>茨城県</option>
+<option>栃木県</option>
+<option>群馬県</option>
+<option>埼玉県</option>
+<option>千葉県</option>
+<option>東京都</option>
+<option>神奈川県</option>
+<option>新潟県</option>
+<option>富山県</option>
+<option>石川県</option>
+<option>福井県</option>
+<option>山梨県</option>
+<option>長野県</option>
+<option>岐阜県</option>
+<option>静岡県</option>
+<option>愛知県</option>
+<option>三重県</option>
+<option>滋賀県</option>
+<option>京都府</option>
+<option>大阪府</option>
+<option>兵庫県</option>
+<option>奈良県</option>
+<option>和歌山県</option>
+<option>鳥取県</option>
+<option>島根県</option>
+<option>岡山県</option>
+<option>広島県</option>
+<option>山口県</option>
+<option>徳島県</option>
+<option>香川県</option>
+<option>愛媛県</option>
+<option>高知県</option>
+<option>福岡県</option>
+<option>佐賀県</option>
+<option>長崎県</option>
+<option>熊本県</option>
+<option>大分県</option>
+<option>宮崎県</option>
+<option>鹿児島県</option>
+<option>沖縄県</option>
+</select>
+<p>市区町村・番地</p>
+<input type="text" name="市区町村・番地" class="wl">
+<p>建物名</p>
+<input type="text" name="建物名" class="wl">
+</dd>
+</dl>
+<dl class="label">
+<dt>ご希望の連絡方法</dt>
+<dd>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="メール">
+メール
+</label>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="お電話">
+お電話
+</label>
+<label>
+<input type="checkbox" name="ご希望の連絡方法[]" value="その他">
+その他
+</label>
+</dd>
+</dl>
+<dl class="radio">
+<dt>お問い合わせ種別<span>必須</span></dt>
+<dd>
+<label>
+<input type="radio" name="お問い合わせ種別" value="技術的なご相談" required>
+技術的なご相談
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="工場見学のご依頼">
+工場見学のご依頼
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="資料請求">
+資料請求
+</label>
+<label>
+<input type="radio" name="お問い合わせ種別" value="その他">
+その他
+</label>
+</dd>
 </dl>
 <dl class="textarea">
 <dt>お問い合わせ内容<span>必須</span></dt>
-<dd><textarea name="お問い合わせ内容" rows="8" class="wl"></textarea></dd>
+<dd>
+<textarea name="お問い合わせ内容" rows="8" class="wl" required></textarea>
+</dd>
 </dl>
-<div class="button"><input type="submit" value="送信内容を確認する"></div>
+<dl class="file">
+<dt>ファイル添付</dt>
+<dd>
+<input type="file" name="upfile[]"><br>
+<input type="file" name="upfile[]">
+</dd>
+</dl>
+<dl class="calendar">
+<dt>ご来社・商談希望日</dt>
+<dd>
+<p>第一希望</p>
+<input type="date" name="第一希望日">
+<p>第二希望</p>
+<input type="date" name="第二希望日">
+</dd>
+</dl>
+<div class="button">
+<input type="submit" value="入力内容の確認">
+</div>
+<ul class="policy">
+<li><a href="/policy/">個人情報保護方針</a></li>
+</ul>
 </form>
 </div>
 </section>
